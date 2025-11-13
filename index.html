@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Séjour à Collioure - Appartement avec parking</title>
+  
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+  
+  <link rel="stylesheet" href="style.css">
+
+ </head>
+ <body>
+  <div class="container">
+   <header class="header">
+    <div class="header-content">
+     <h1 class="main-title" id="main-title">Séjour à Collioure</h1>
+     <p class="subtitle" id="subtitle">Appartement de charme avec parking</p>
+    </div>
+   </header>
+   <nav class="navigation">
+    <div class="nav-buttons">
+     <button class="nav-button active" onclick="showPage('home', this)">🏠 Accueil</button> 
+     <button class="nav-button" onclick="showPage('gallery', this)" id="gallery-nav">📸 Galerie Photos</button>
+    </div>
+   </nav>
+   <div id="home-page" class="page active"><div class="hero-photo">
+     <div class="hero-image">
+      <div class="hero-overlay">
+       <h2 class="hero-text">Bienvenue à Collioure</h2>
+       <p class="hero-subtitle">Votre appartement de charme vous attend</p>
+      </div>
+     </div>
+    </div>
+    <section class="description-section">
+     <h2 class="description-title" id="description-title">Appartement de 40 m² pouvant héberger de 02 à 04 personnes</h2>
+     <p class="description-text">Une place de parking pour votre véhicule incluse.</p>
+     <p class="description-text">Grand séjour avec cuisine équipée (LV, MO, plaque et four gaz, cafetière Tassimo) et coin détente avec canapé convertible (un vrai lit). Une chambre lit 2 places en 140 (standard) avec bureau et nombreux rangements. Une salle d'eau avec douche et toilette. Une buanderie avec LL et rangement valise. Un coin terrasse est à votre disposition.</p>
+    </section>
+    <div class="location-info">
+     <h3 class="location-title">Localisation idéale</h3>
+     <p class="location-text">À 3 minutes à pied de la gare et 7 minutes du centre ville de Collioure</p>
+    </div>
+    <div class="features-grid">
+     <div class="feature-card">
+      <div class="feature-icon">
+       🏆
+      </div>
+      <h3 class="feature-title">Super hôte</h3>
+      <p class="feature-text">Nous apportons une importance considérable à votre entière satisfaction et sommes de supers hôtes.</p>
+     </div>
+     <div class="feature-card">
+      <div class="feature-icon">
+       🌙
+      </div>
+      <h3 class="feature-title">Nuits calmes</h3>
+      <p class="feature-text">À quelques pas du tumulte touristique, un vrai havre de paix.</p>
+     </div>
+     <div class="feature-card">
+      <div class="feature-icon">
+       🎯
+      </div>
+      <h3 class="feature-title">Localisation idéale</h3>
+      <p class="feature-text">Notre appartement se situe à juste quelques pas de la gare et à 7 minutes du centre ville de Collioure.</p>
+     </div>
+     <div class="feature-card">
+      <div class="feature-icon">
+       🤝
+      </div>
+      <h3 class="feature-title">Accueil personnalisé</h3>
+      <p class="feature-text">Caution lors de votre entrée et accueil chaleureux.</p>
+     </div>
+     <div class="feature-card">
+      <div class="feature-icon">
+       💡
+      </div>
+      <h3 class="feature-title">Délicates attentions</h3>
+      <p class="feature-text">Nous ne serons avares d'aucun conseil sur vos randonnées, balades, circuits touristiques et surtout nos coups de cœur commerces et "restaurations".</p>
+     </div>
+     <div class="feature-card">
+      <div class="feature-icon">
+       🚗
+      </div>
+      <h3 class="feature-title">Parking inclus</h3>
+      <p class="feature-text">Une place de parking privée pour votre véhicule est incluse dans la location.</p>
+     </div>
+    </div><div class="bottom-photo">
+     <div class="bottom-image">
+      <div class="bottom-overlay">
+       <h3 class="bottom-text">Découvrez les merveilles de Collioure</h3>
+       <p class="bottom-subtitle">Entre mer et montagne, un cadre exceptionnel</p>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div id="gallery-page" class="page">
+    <div class="gallery-intro">
+     <h2 id="gallery-title">Galerie Photos</h2>
+     <p>Découvrez notre appartement et les merveilles de Collioure à travers ces images</p>
+    </div>
+    <div class="gallery-grid">
+     <div class="photo-item" onclick="openModal(0)">
+      <div class="photo-placeholder"><span class="photo-number">1</span> 🏠
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Façade de l'appartement</h3>
+       <p class="photo-text">Vue extérieure de notre charmant appartement avec son entrée privée et sa place de parking dédiée.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(1)">
+      <div class="photo-placeholder"><span class="photo-number">2</span> 🛋️
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Salon principal</h3>
+       <p class="photo-text">Grand séjour lumineux avec canapé convertible confortable, parfait pour se détendre après une journée de visite.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(2)">
+      <div class="photo-placeholder"><span class="photo-number">3</span> 🍳
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Cuisine équipée</h3>
+       <p class="photo-text">Cuisine moderne avec lave-vaisselle, micro-ondes, plaque et four gaz, cafetière Tassimo. Tout pour préparer vos repas.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(3)">
+      <div class="photo-placeholder"><span class="photo-number">4</span> 🛏️
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Chambre principale</h3>
+       <p class="photo-text">Chambre avec lit double 140cm, bureau et nombreux rangements pour un séjour confortable.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(4)">
+      <div class="photo-placeholder"><span class="photo-number">5</span> 🚿
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Salle d'eau</h3>
+       <p class="photo-text">Salle d'eau moderne avec douche et toilette, parfaitement aménagée pour votre confort.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(5)">
+      <div class="photo-placeholder"><span class="photo-number">6</span> 🌿
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Terrasse privée</h3>
+       <p class="photo-text">Coin terrasse intime où vous pourrez prendre vos petits déjeuners ou vous relaxer en fin de journée.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(6)">
+      <div class="photo-placeholder"><span class="photo-number">7</span> 🚗
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Place de parking</h3>
+       <p class="photo-text">Parking privé sécurisé inclus dans la location, un vrai plus à Collioure !</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(7)">
+      <div class="photo-placeholder"><span class="photo-number">8</span> 🏰
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Château Royal de Collioure</h3>
+       <p class="photo-text">Le magnifique château royal, emblème de Collioure, à seulement quelques minutes à pied de l'appartement.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(8)">
+      <div class="photo-placeholder"><span class="photo-number">9</span> ⛵
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Port de Collioure</h3>
+       <p class="photo-text">Le port pittoresque avec ses barques catalanes colorées, un des plus beaux de la Méditerranée.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(9)">
+      <div class="photo-placeholder"><span class="photo-number">10</span> 🏖️
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Plage des Boramar</h3>
+       <p class="photo-text">Plage de galets au cœur du village, parfaite pour la baignade avec vue sur le château.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(10)">
+      <div class="photo-placeholder"><span class="photo-number">11</span> 🎨
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Rue du centre historique</h3>
+       <p class="photo-text">Les ruelles colorées du centre-ville qui ont inspiré de nombreux peintres comme Matisse et Derain.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(11)">
+      <div class="photo-placeholder"><span class="photo-number">12</span> ⛪
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Église Notre-Dame-des-Anges</h3>
+       <p class="photo-text">L'église emblématique de Collioure avec son clocher-phare unique au monde, symbole de la ville.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(12)">
+      <div class="photo-placeholder"><span class="photo-number">13</span> 🍷
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Terrasses de restaurants</h3>
+       <p class="photo-text">Les terrasses des restaurants face à la mer où déguster les spécialités locales et les vins de Collioure.</p>
+      </div>
+     </div>
+     <div class="photo-item" onclick="openModal(13)">
+      <div class="photo-placeholder"><span class="photo-number">14</span> 🌅
+      </div>
+      <div class="photo-description">
+       <h3 class="photo-title">Coucher de soleil sur la baie</h3>
+       <p class="photo-text">Vue panoramique sur la baie de Collioure au coucher du soleil, un spectacle inoubliable depuis les hauteurs du village.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+   <section class="contact-section">
+    <h2 class="contact-title" id="contact-title">Réservation ou renseignement</h2>
+    <div class="contact-info">
+     <div class="contact-item">
+      <div class="contact-label">
+       Appelez le
+      </div>
+      <div class="contact-value"><a href="tel:0628050829" class="contact-link" id="phone-number">06.28.05.08.29</a>
+      </div>
+     </div>
+     <div class="contact-item">
+      <div class="contact-label">
+       ou
+      </div>
+      <div class="contact-value"><a href="mailto:javays@gmail.com" class="contact-link" id="email">javays@gmail.com</a>
+      </div>
+     </div>
+    </div>
+   </section><div id="modal-overlay" class="modal-overlay" onclick="closeModal(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+     <div class="modal-image" id="modal-image">
+      <div class="modal-counter" id="modal-counter">
+       1 / 14
+      </div><button class="modal-close" onclick="closeModal()" aria-label="Fermer">✕</button> <button class="modal-nav prev" id="prev-btn" onclick="previousImage()" aria-label="Image précédente">‹</button> <button class="modal-nav next" id="next-btn" onclick="nextImage()" aria-label="Image suivante">›</button>
+      <div class="swipe-indicator">
+       Glissez ou cliquez pour naviguer
+      </div>
+     </div>
+     <div class="modal-info">
+      <h3 class="modal-title" id="modal-title">Titre de la photo</h3>
+      <p class="modal-description" id="modal-description">Description de la photo</p>
+     </div>
+    </div>
+   </div><button class="mobile-contact-btn" onclick="scrollToContact()" aria-label="Aller au contact" title="Contact"> 📞 </button>
+  </div>
+  
+  <script src="script.js"></script>
+ </body>
+</html>
